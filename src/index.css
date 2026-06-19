@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #050816;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #6d5dfc;
+  border-radius: 20px;
+}
+@keyframes rotateSlow {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.rotate-slow {
+  animation: rotateSlow 25s linear infinite;
+}
+
+@keyframes float {
+  0% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-15px);
+  }
+
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+.float1 {
+  animation: float 4s ease-in-out infinite;
+}
+
+.float2 {
+  animation: float 5s ease-in-out infinite;
+}
+
+.float3 {
+  animation: float 6s ease-in-out infinite;
+}
+
+.float4 {
+  animation: float 7s ease-in-out infinite;
+}
