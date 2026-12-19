@@ -2,30 +2,54 @@ function Skills() {
   const skillCategories = [
     {
       title: "Languages",
-      skills: ["JavaScript", "C++", "Python"],
+      skills: ["C", "C++", "Python", "JavaScript", "TypeScript"],
     },
     {
       title: "Frontend",
-      skills: ["React", "HTML5", "CSS3", "Tailwind CSS","Responsive Design"],
+      skills: [
+        "React.js",
+        "Redux Toolkit",
+        "React Router",
+        "HTML5",
+        "CSS3",
+        "Tailwind CSS",
+        "Responsive Design",
+      ],
     },
     {
-      title: "Database",
-      skills: ["MongoDB", "MySQL"],
+      title: "Backend",
+      skills: ["Node.js", "Express.js", "REST APIs", "JWT Authentication"],
     },
     {
-      title: "GenAI",
-      skills: ["LangChain", "RAG", "Ollama","Agentic AI","Prompt Engineering" ,"FAISS","llama3","Langraph"],
+      title: "Databases & Vector DBs",
+      skills: ["MongoDB", "MySQL", "FAISS", "ChromaDB"],
     },
     {
-      title: "Tools",
-      skills: ["Git", "GitHub"],
+      title: "GenAI & LLM",
+      skills: [
+        "Generative AI",
+        "RAG",
+        "LLM Integration",
+        "LangChain",
+        "LangGraph",
+        "Ollama",
+        "Llama 3",
+        "Sentence Transformers",
+        "Semantic Search",
+        "Agentic AI",
+        "Prompt Engineering",
+      ],
+    },
+    {
+      title: "Tools & Platforms",
+      skills: ["Git", "GitHub", "Postman", "Vercel", "Netlify", "Render"],
     },
   ];
 
   const proficiency = [
-    { skill: "JavaScript / React", value: 85 },
-    { skill: "MongoDB", value: 70 },
-    { skill: "Python / GenAI", value: 80 },
+    { skill: "JavaScript / React / TypeScript", value: 85 },
+    { skill: "Node.js / Express / MongoDB", value: 75 },
+    { skill: "Python / GenAI / RAG", value: 80 },
     { skill: "DSA / C++", value: 90 },
   ];
 
@@ -57,11 +81,11 @@ function Skills() {
           text-transparent
           "
         >
-           Skills
+          Skills
         </h2>
 
         <p className="text-gray-400 mt-4 text-lg">
-          Technologies I use to build modern web applications.
+          Technologies I use to build modern full-stack web and AI applications.
         </p>
 
         {/* Skill Categories */}
@@ -238,7 +262,7 @@ function Skills() {
                 cursor-pointer
                 "
               >
-                🚀 FrontEnd Development
+                🚀 Full-Stack (MERN) Development
               </div>
 
               <div
