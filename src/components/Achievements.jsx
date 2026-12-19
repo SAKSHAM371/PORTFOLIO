@@ -13,7 +13,7 @@ function Achievements() {
     },
 
     {
-      number: "3+",
+      number: "4+",
       label: "Major Projects",
       description: "FrontEnd & AI Based",
     },
