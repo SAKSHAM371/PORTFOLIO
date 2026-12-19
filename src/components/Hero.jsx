@@ -128,7 +128,7 @@ function Hero() {
                 }}
               ></div>
 
-              {/* CENTER CIRCLE */}
+              {/* CENTER CIRCLE WITH PHOTO */}
 
               <div
                 className="
@@ -143,27 +143,20 @@ function Hero() {
                 to-purple-500/20
                 backdrop-blur-lg
                 border
-                border-white/10
+                border-white/20
+                overflow-hidden
+                shadow-xl
+                shadow-purple-500/20
                 flex
                 items-center
                 justify-center
                 "
               >
-
-                <h1
-                  className="
-                  text-7xl
-                  font-extrabold
-                  bg-gradient-to-r
-                  from-blue-500
-                  to-purple-500
-                  bg-clip-text
-                  text-transparent
-                  "
-                >
-                  SA
-                </h1>
-
+                <img
+                  src="/Saksham.jpeg"
+                  alt="Saksham Arya"
+                  className="w-full h-full object-cover object-top"
+                />
               </div>
 
               {/* REACT */}
