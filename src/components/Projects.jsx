@@ -1,20 +1,20 @@
 function Projects() {
   const projects = [
-  {
-    title: "1. QueryPDF AI",
-    tech: ["LangChain", "FAISS", "Ollama", "Python"],
-    description:
-      "A Retrieval-Augmented Generation chatbot that answers questions directly from PDF documents using semantic search.",
-    features: [
-      "PDF Parsing",
-      "Semantic Search",
-      "Vector Database",
-      "Context Aware Responses",
-    ],
-    github: "https://github.com/SAKSHAM371/RAG-CHATBOT",
-    demo: null,
+    {
+      title: "1. QueryPDF AI",
+      tech: ["LangChain", "FAISS", "Ollama", "Python"],
+      description:
+        "A Retrieval-Augmented Generation chatbot that answers questions directly from PDF documents using semantic search.",
+      features: [
+        "PDF Parsing",
+        "Semantic Search",
+        "Vector Database",
+        "Context Aware Responses",
+      ],
+      github: "https://github.com/SAKSHAM371/RAG-CHATBOT",
+      demo: null,
 
-    code: `const chunks = splitText(pdf);
+      code: `const chunks = splitText(pdf);
 
 const vectorStore =
 FAISS.fromDocuments(
@@ -24,23 +24,23 @@ FAISS.fromDocuments(
 
 const answer =
 llm.invoke(query);`,
-  },
+    },
 
-  {
-    title: "2. Disaster Management System",
-    tech: ["React", "Node.js", "Express", "MongoDB"],
-    description:
-      "Full-stack disaster response platform with emergency alerts, rescue requests and management dashboard.",
-    features: [
-      "Emergency Alerts",
-      "User Authentication",
-      "Admin Dashboard",
-      "Real-time Updates",
-    ],
-    github: "https://github.com/T1GER0P/Disaster-Alert-System",
-    demo: null,
+    {
+      title: "2. Disaster Management System",
+      tech: ["React", "Node.js", "Express", "MongoDB"],
+      description:
+        "Full-stack disaster response platform with emergency alerts, rescue requests and management dashboard.",
+      features: [
+        "Emergency Alerts",
+        "User Authentication",
+        "Admin Dashboard",
+        "Real-time Updates",
+      ],
+      github: "https://github.com/T1GER0P/Disaster-Alert-System",
+      demo: null,
 
-    code: `const alert = {
+      code: `const alert = {
   disaster: "Flood",
   location: "Delhi",
   severity: "High"
@@ -49,23 +49,23 @@ llm.invoke(query);`,
 notifyUsers(alert);
 
 updateDashboard(alert);`,
-  },
+    },
 
-  {
-    title: "3. DSA Visualizer",
-    tech: ["React", "JavaScript", "Tailwind CSS","MongoDB","Express.js"],
-    description:
-      "Interactive visualization platform for sorting and searching algorithms.",
-    features: [
-      "Sorting Visualizer",
-      "Searching Visualizer",
-      "Responsive UI",
-      "Interactive Controls",
-    ],
-    github: "#",
-    demo: "https://shiny-kulfi-a80aad.netlify.app/",
+    {
+      title: "3. DSA Visualizer",
+      tech: ["React", "JavaScript", "Tailwind CSS", "MongoDB", "Express.js"],
+      description:
+        "Interactive visualization platform for sorting and searching algorithms.",
+      features: [
+        "Sorting Visualizer",
+        "Searching Visualizer",
+        "Responsive UI",
+        "Interactive Controls",
+      ],
+      github: "https://github.com/SAKSHAM371/DSA_VISUALIZER",
+      demo: "https://shiny-kulfi-a80aad.netlify.app/",
 
-    code: `function bubbleSort(arr){
+      code: `function bubbleSort(arr){
 
   for(let i=0;i<arr.length;i++){
 
@@ -81,8 +81,30 @@ updateDashboard(alert);`,
 
   return arr;
 }`,
-  },
-];
+    },
+
+    {
+      title: "4. Krafting Experience",
+      tech: ["React.js", "JavaScript", "Tailwind CSS", "React Router", "HTML", "CSS"],
+      description:
+        "A responsive travel and holiday booking platform featuring domestic and international packages, destination explorer, and smooth multi-screen navigation.",
+      features: [
+        "User Authentication & Login",
+        "Reusable React Components",
+        "React Router Navigation",
+        "Responsive Modern UI",
+      ],
+      github: "https://github.com/SAKSHAM371/KRAFTING-EXPERIENCE",
+      demo: "https://curious-douhua-8d186b.netlify.app",
+
+      code: `<Routes>
+  <Route path="/" element={<Home />} />
+  <Route path="/packages" element={<Packages />} />
+  <Route path="/login" element={<Login />} />
+</Routes>`,
+    },
+  ];
+
   return (
     <section
       id="projects"
@@ -257,66 +279,66 @@ updateDashboard(alert);`,
 
                 </div>
 
-               {/* RIGHT */}
+                {/* RIGHT */}
 
-<div
-  className="
-  bg-black
-  p-8
+                <div
+                  className="
+                  bg-black
+                  p-8
 
-  bg-gradient-to-br
-  from-slate-950
-  to-[#0f172a]
-  "
->
+                  bg-gradient-to-br
+                  from-slate-950
+                  to-[#0f172a]
+                  "
+                >
 
-  <div
-    className="
-    bg-slate-950/70
-    backdrop-blur-lg
+                  <div
+                    className="
+                    bg-slate-950/70
+                    backdrop-blur-lg
 
-    rounded-2xl
-    h-full
-    p-6
+                    rounded-2xl
+                    h-full
+                    p-6
 
-    border
-    border-white/10
+                    border
+                    border-white/10
 
-    hover:border-purple-500/40
-    hover:shadow-lg
-    hover:shadow-purple-500/10
+                    hover:border-purple-500/40
+                    hover:shadow-lg
+                    hover:shadow-purple-500/10
 
-    transition-all
-    duration-500
-    "
-  >
+                    transition-all
+                    duration-500
+                    "
+                  >
 
-    <div className="flex gap-2 mb-5">
+                    <div className="flex gap-2 mb-5">
 
-      <div className="w-3 h-3 rounded-full bg-red-500"></div>
-      <div className="w-3 h-3 rounded-full bg-yellow-500"></div>
-      <div className="w-3 h-3 rounded-full bg-green-500"></div>
+                      <div className="w-3 h-3 rounded-full bg-red-500"></div>
+                      <div className="w-3 h-3 rounded-full bg-yellow-500"></div>
+                      <div className="w-3 h-3 rounded-full bg-green-500"></div>
 
-    </div>
+                    </div>
 
-    <pre
-      className="
-      text-sm
-      text-gray-400
+                    <pre
+                      className="
+                      text-sm
+                      text-gray-400
 
-      whitespace-pre-wrap
-      overflow-hidden
+                      whitespace-pre-wrap
+                      overflow-hidden
 
-      leading-7
-      font-mono
-      "
-    >
-      {project.code}
-    </pre>
+                      leading-7
+                      font-mono
+                      "
+                    >
+                      {project.code}
+                    </pre>
 
-  </div>
+                  </div>
 
-</div>
+                </div>
               </div>
 
             </div>
