@@ -48,7 +48,8 @@ function Skills() {
 
   const proficiency = [
     { skill: "JavaScript / React / TypeScript", value: 85 },
-    { skill: "Node.js / Express / MongoDB", value: 75 },
+    { skill: "Backend (Node.js / Express / REST APIs)", value: 80 },
+    { skill: "Databases (MongoDB / MySQL / FAISS)", value: 75 },
     { skill: "Python / GenAI / RAG", value: 80 },
     { skill: "DSA / C++", value: 90 },
   ];
@@ -263,6 +264,24 @@ function Skills() {
                 "
               >
                 🚀 Full-Stack (MERN) Development
+              </div>
+
+              <div
+                className="
+                border border-white/10
+                rounded-xl
+                p-4
+
+                hover:border-purple-500
+                hover:bg-purple-500/5
+                hover:translate-x-2
+
+                transition-all
+                duration-300
+                cursor-pointer
+                "
+              >
+                🛠️ Backend & REST API Development
               </div>
 
               <div
