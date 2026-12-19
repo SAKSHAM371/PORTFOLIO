@@ -50,15 +50,11 @@ function About() {
             "
           >
             <p className="text-gray-300 leading-8">
-              I'm a B.Tech CSE student at IMS Engineering College,
-              passionate about building modern web applications,
-              solving DSA problems and exploring AI technologies.
+             I'm a Full-Stack Developer specializing in the MERN stack, TypeScript, and Generative AI. I focus on building scalable web applications, solving complex DSA problems, and designing practical LLM workflows.
             </p>
 
             <p className="text-gray-400 leading-8 mt-6">
-              From React projects to RAG Chatbots and Full Stack
-              Applications, I enjoy creating products that solve
-              real-world problems and improve user experiences.
+              From responsive React interfaces to local RAG chatbots and end-to-end backend APIs, I enjoy turning ideas into reliable products that solve real-world problems and deliver smooth user experiences.
             </p>
 
             {/* Stats */}

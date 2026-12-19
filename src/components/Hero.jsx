@@ -1,3 +1,5 @@
+import sakshamImg from "../assets/Saksham.jpeg";
+
 function Hero() {
   return (
     <section className="min-h-screen bg-[#050816] text-white relative overflow-hidden">
@@ -37,14 +39,11 @@ function Hero() {
             <div className="w-24 h-1 bg-gradient-to-r from-blue-500 to-purple-500 rounded-full mt-8"></div>
 
             <p className="text-xl text-gray-300 mt-8">
-              Frontend Developer • React Developer
+              Software Developer | MERN Stack Developer | GEN AI
             </p>
 
             <p className="text-gray-400 leading-8 mt-6 max-w-xl">
-              Building modern web applications using React,
-              JavaScript and AI technologies. Passionate about
-              problem solving, DSA and creating beautiful user
-              experiences.
+              Building scalable full-stack MERN applications and local AI/RAG pipelines with React, TypeScript, Node.js, and Python. Focused on clean architecture, DSA, and fast user experiences.
             </p>
 
             <div className="flex gap-5 mt-10">
@@ -128,7 +127,7 @@ function Hero() {
                 }}
               ></div>
 
-              {/* CENTER CIRCLE */}
+              {/* CENTER CIRCLE WITH PHOTO */}
 
               <div
                 className="
@@ -143,27 +142,20 @@ function Hero() {
                 to-purple-500/20
                 backdrop-blur-lg
                 border
-                border-white/10
+                border-white/20
+                overflow-hidden
+                shadow-xl
+                shadow-purple-500/20
                 flex
                 items-center
                 justify-center
                 "
               >
-
-                <h1
-                  className="
-                  text-7xl
-                  font-extrabold
-                  bg-gradient-to-r
-                  from-blue-500
-                  to-purple-500
-                  bg-clip-text
-                  text-transparent
-                  "
-                >
-                  SA
-                </h1>
-
+                <img
+                  src={sakshamImg}
+                  alt="Saksham Arya"
+                  className="w-full h-full object-cover object-top"
+                />
               </div>
 
               {/* REACT */}
